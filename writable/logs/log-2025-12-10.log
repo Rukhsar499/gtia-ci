@@ -1,0 +1,52 @@
+ERROR - 2025-12-10 10:49:19 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gtia\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\gtia\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'gtia_blog', 3306, '', 0)
+#1 C:\xampp\htdocs\gtia\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\gtia\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\gtia\system\Model.php(921): CodeIgniter\Database\BaseConnection->query('SELECT B.*, BC....', Array)
+#4 C:\xampp\htdocs\gtia\app\Models\Blogmanagement.php(25): CodeIgniter\Model->__call('query', Array)
+#5 C:\xampp\htdocs\gtia\app\Controllers\Blog.php(22): App\Models\Blogmanagement->getBlogList('ACTIVE')
+#6 C:\xampp\htdocs\gtia\system\CodeIgniter.php(933): App\Controllers\Blog->index()
+#7 C:\xampp\htdocs\gtia\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+#8 C:\xampp\htdocs\gtia\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\gtia\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\gtia\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\gtia\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp\htdocs\gtia\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gtia\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\gtia\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\gtia\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\gtia\system\Model.php(921): CodeIgniter\Database\BaseConnection->query('SELECT B.*, BC....', Array)
+#3 C:\xampp\htdocs\gtia\app\Models\Blogmanagement.php(25): CodeIgniter\Model->__call('query', Array)
+#4 C:\xampp\htdocs\gtia\app\Controllers\Blog.php(22): App\Models\Blogmanagement->getBlogList('ACTIVE')
+#5 C:\xampp\htdocs\gtia\system\CodeIgniter.php(933): App\Controllers\Blog->index()
+#6 C:\xampp\htdocs\gtia\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+#7 C:\xampp\htdocs\gtia\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gtia\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gtia\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gtia\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gtia\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-12-10 10:49:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: blog]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Model.php(921): CodeIgniter\Database\BaseConnection->query('SELECT B.*, BC.category_name AS category_name, BCS.category_name AS sub_category_name 
+                    FROM blogs AS B
+                    LEFT JOIN blog_category AS BC ON B.category_id = BC.id 
+                    LEFT JOIN blog_category AS BCS ON B.sub_category_id = BCS.id
+                    WHERE B.status = ?
+                    ORDER BY B.id DESC', [...])
+ 3 APPPATH\Models\Blogmanagement.php(25): CodeIgniter\Model->__call('query', [...])
+ 4 APPPATH\Controllers\Blog.php(22): App\Models\Blogmanagement->getBlogList('ACTIVE')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Blog->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')

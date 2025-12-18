@@ -1,0 +1,69 @@
+ERROR - 2025-12-17 13:28:51 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gtia\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\gtia\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'gtia_blog', 3306, '', 0)
+#1 C:\xampp\htdocs\gtia\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\gtia\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\gtia\system\Model.php(921): CodeIgniter\Database\BaseConnection->query('SELECT B.*, BC....', Array)
+#4 C:\xampp\htdocs\gtia\app\Models\Blogmanagement.php(25): CodeIgniter\Model->__call('query', Array)
+#5 C:\xampp\htdocs\gtia\app\Controllers\Blog.php(22): App\Models\Blogmanagement->getBlogList('ACTIVE')
+#6 C:\xampp\htdocs\gtia\system\CodeIgniter.php(933): App\Controllers\Blog->index()
+#7 C:\xampp\htdocs\gtia\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+#8 C:\xampp\htdocs\gtia\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\gtia\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\gtia\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\gtia\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp\htdocs\gtia\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\gtia\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\gtia\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\gtia\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\gtia\system\Model.php(921): CodeIgniter\Database\BaseConnection->query('SELECT B.*, BC....', Array)
+#3 C:\xampp\htdocs\gtia\app\Models\Blogmanagement.php(25): CodeIgniter\Model->__call('query', Array)
+#4 C:\xampp\htdocs\gtia\app\Controllers\Blog.php(22): App\Models\Blogmanagement->getBlogList('ACTIVE')
+#5 C:\xampp\htdocs\gtia\system\CodeIgniter.php(933): App\Controllers\Blog->index()
+#6 C:\xampp\htdocs\gtia\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+#7 C:\xampp\htdocs\gtia\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\gtia\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\gtia\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\gtia\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\gtia\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-12-17 13:28:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: blog]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Model.php(921): CodeIgniter\Database\BaseConnection->query('SELECT B.*, BC.category_name AS category_name, BCS.category_name AS sub_category_name 
+                    FROM blogs AS B
+                    LEFT JOIN blog_category AS BC ON B.category_id = BC.id 
+                    LEFT JOIN blog_category AS BCS ON B.sub_category_id = BCS.id
+                    WHERE B.status = ?
+                    ORDER BY B.id DESC', [...])
+ 3 APPPATH\Models\Blogmanagement.php(25): CodeIgniter\Model->__call('query', [...])
+ 4 APPPATH\Controllers\Blog.php(22): App\Models\Blogmanagement->getBlogList('ACTIVE')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Blog->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+ERROR - 2025-12-17 11:37:19 --> Form Data: {"entry_date":null,"candidate_name":null,"candidate_number":null,"alternative_number":"","email_id":null,"qualification":"","course":null,"location":null,"postal_code":null,"query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 11:40:27 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"new@gamil.com","qualification":"","course":"1","location":"Park Street","postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 11:45:57 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"new@gamil.com","qualification":"","course":"1","location":null,"postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 11:46:14 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"new@gamil.com","qualification":"","course":"1","location":null,"postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 11:46:54 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"new@gamil.com","qualification":"","course":"1","location":null,"postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 11:47:29 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"vishal@gmail.com","qualification":"","course":"7","location":"3","postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 11:50:12 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"vishal@gmail.com","qualification":"","course":"7","location":"3","postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 11:51:43 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"vishal@gmail.com","qualification":"","course":"7","location":"3","postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 11:59:19 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"ruks@gamil.com","qualification":"","course":"7","location":"3","postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 12:00:12 --> Form Data: {"entry_date":null,"candidate_name":"abhilash","candidate_number":"9477033281","alternative_number":"","email_id":"abhi@gamil.com","qualification":"","course":"7","location":"3","postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 12:40:15 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033282","alternative_number":"","email_id":"abhi@gamil.com","qualification":"","course":"1","location":"","postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 13:01:23 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar2","candidate_number":"9477033280","alternative_number":"","email_id":"abhi@gamil.com","qualification":"","course":"7","location":null,"postal_code":"700039","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 13:05:32 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"abhi@gamil.com","qualification":"","course":"7","location":null,"postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 13:08:22 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar","candidate_number":"9477033280","alternative_number":"","email_id":"abhi@gamil.com","qualification":"","course":"7","location":"","postal_code":"700001","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 13:28:24 --> Form Data: {"entry_date":null,"candidate_name":"rukhsar3","candidate_number":"9477033283","alternative_number":"","email_id":"test@gmail.com","qualification":"","course":"7","location":null,"postal_code":"700039","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 13:34:04 --> Form Data: {"entry_date":null,"candidate_name":"contact","candidate_number":"9477033289","alternative_number":"","email_id":"abhi@gamil.com","qualification":"","course":"5","location":null,"postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}
+ERROR - 2025-12-17 13:38:00 --> Form Data: {"entry_date":null,"candidate_name":"rukhsarhome","candidate_number":"9477033288","alternative_number":"","email_id":"abhi@gamil.com","qualification":"","course":"2","location":null,"postal_code":"700016","query":"","source":"Website","enquiry_type":"Counselling","institution":"","entry_by":"0","udf1":"","udf2":"","udf3":"","udf4":"","udf5":""}

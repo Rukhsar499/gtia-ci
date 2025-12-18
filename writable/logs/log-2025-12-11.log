@@ -1,0 +1,432 @@
+CRITICAL - 2025-12-11 06:25:09 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 06:29:32 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 06:29:53 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 06:34:39 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 06:44:37 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 06:46:03 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 06:50:24 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 06:51:45 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 06:56:12 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:01:59 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:02:11 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:07:38 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(41): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:18:51 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+WARNING - 2025-12-11 07:20:17 --> [DEPRECATED] Passing lowercase HTTP method "get" is deprecated. Use uppercase HTTP method like "GET". in SYSTEMPATH\Router\RouteCollection.php on line 1026.
+ 1 SYSTEMPATH\Router\RouteCollection.php(1026): trigger_error('Passing lowercase HTTP method "get" is deprecated. Use uppercase HTTP method like "GET".', 16384)
+ 2 APPPATH\Config\Routes.php(34): CodeIgniter\Router\RouteCollection->match([...], 'submit-counselling', 'FormController::submitCounselling')
+ 3 SYSTEMPATH\Router\RouteCollection.php(339): require('C:\\xampp\\htdocs\\gtia\\app\\Config\\Routes.php')
+ 4 SYSTEMPATH\CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 5 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+WARNING - 2025-12-11 07:20:17 --> [DEPRECATED] Passing lowercase HTTP method "post" is deprecated. Use uppercase HTTP method like "POST". in SYSTEMPATH\Router\RouteCollection.php on line 1026.
+ 1 SYSTEMPATH\Router\RouteCollection.php(1026): trigger_error('Passing lowercase HTTP method "post" is deprecated. Use uppercase HTTP method like "POST".', 16384)
+ 2 APPPATH\Config\Routes.php(34): CodeIgniter\Router\RouteCollection->match([...], 'submit-counselling', 'FormController::submitCounselling')
+ 3 SYSTEMPATH\Router\RouteCollection.php(339): require('C:\\xampp\\htdocs\\gtia\\app\\Config\\Routes.php')
+ 4 SYSTEMPATH\CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 5 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:20:18 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:20:42 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:20:45 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:20:47 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:20:48 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 07:20:50 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 08:10:38 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 08:16:52 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 08:17:05 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: POST, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 08:17:39 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 08:18:11 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 10:28:24 --> CodeIgniter\HTTP\Exceptions\HTTPException: 22 : The requested URL returned error: 401
+[Method: GET, Route: submit-counselling]
+in SYSTEMPATH\HTTP\CURLRequest.php on line 699.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(699): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 401')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(381): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(150): CodeIgniter\HTTP\CURLRequest->send('POST', 'https://api.gtiaindia.org/api/v1/submit_data')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(225): CodeIgniter\HTTP\CURLRequest->request('POST', 'https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 5 APPPATH\Controllers\FormController.php(44): CodeIgniter\HTTP\CURLRequest->post('https://api.gtiaindia.org/api/v1/submit_data', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\FormController->submitCounselling()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\FormController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+DEBUG - 2025-12-11 10:40:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-11 13:27:35 --> ErrorException: include(popupform.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in APPPATH\Views\home.php on line 1025.
+ 1 APPPATH\Views\home.php(1025): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(popupform.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\gtia\\app\\Views\\home.php', 1025)
+ 2 APPPATH\Views\home.php(1025): include()
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gtia\\app\\Views\\home.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('home', [], true)
+ 6 APPPATH\Controllers\Home.php(9): view('home')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-11 13:28:11 --> ErrorException: include(componets/popupform.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in APPPATH\Views\footer.php on line 240.
+ 1 APPPATH\Views\footer.php(240): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(componets/popupform.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\gtia\\app\\Views\\footer.php', 240)
+ 2 APPPATH\Views\footer.php(240): include()
+ 3 APPPATH\Views\home.php(1026): include('C:\\xampp\\htdocs\\gtia\\app\\Views\\footer.php')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gtia\\app\\Views\\home.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('home', [], true)
+ 7 APPPATH\Controllers\Home.php(9): view('home')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+DEBUG - 2025-12-11 13:42:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

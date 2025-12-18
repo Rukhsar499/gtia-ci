@@ -1,0 +1,51 @@
+CRITICAL - 2025-12-13 18:31:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "popupform.php"
+[Method: GET, Route: blog]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('popupform.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('popupform', [], true)
+ 3 APPPATH\Views\blog.php(86): view('popupform')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gtia\\app\\Views\\blog.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('blog', [], true)
+ 7 APPPATH\Controllers\Blog.php(26): view('blog', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Blog->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-13 18:31:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "popupform.php"
+[Method: GET, Route: blog]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('popupform.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('popupform', [], true)
+ 3 APPPATH\Views\blog.php(86): view('popupform')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gtia\\app\\Views\\blog.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('blog', [], true)
+ 7 APPPATH\Controllers\Blog.php(26): view('blog', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Blog->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
+CRITICAL - 2025-12-13 18:31:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "popupform.php"
+[Method: GET, Route: blog]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('popupform.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('popupform', [], true)
+ 3 APPPATH\Views\blog.php(86): view('popupform')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\gtia\\app\\Views\\blog.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('blog', [], true)
+ 7 APPPATH\Controllers\Blog.php(26): view('blog', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Blog->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Blog))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\gtia\\public\\index.php')
